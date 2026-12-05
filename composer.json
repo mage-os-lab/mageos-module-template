@@ -1,5 +1,5 @@
 {
-    "name": ":vendor/:packge",
+    "name": ":vendor/:package",
     "description": ":description",
     "type": "magento2-module",
     "license": [
@@ -12,7 +12,8 @@
       }
     ],
     "require": {
-        "php": ":php-constraint"
+        "php": ":php-constraint",
+        "magento/framework": "*"
     },
     "require-dev": {
         "phpunit/phpunit": "^9.5"
